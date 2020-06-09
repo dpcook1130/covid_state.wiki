@@ -5,8 +5,11 @@ This repository contains a Jupyter Notebook (covid_state.ipynb) and a python fil
 ### Installation
 1) Create a folder which will contain both this repo (**covid_state**) and the repo **NYT-covid-19-data**.
 2) Change directory to the folder which you just created and clone the **covid_state** and **NYT-covid-19-data** repos by executing the following at the command line:
+
     a) git clone https://github.com/dpcook1130/covid_state.git
+
     b) git clone https://github.com/dpcook1130/NYT-covid-19-data.git
+
 3) Change directory to **covid_state** and run the python script **covid_state.py**
 
 ### Output
