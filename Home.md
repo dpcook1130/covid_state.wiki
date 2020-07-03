@@ -3,7 +3,7 @@
 This repository contains a Jupyter Notebook (covid_state.ipynb) and a python file (covid_state.py) which use the covid-19 data from the New York Times repository (https://github.com/nytimes/covid-19-data) to plot case and death data as a function of time for each of the 50 states. This will focus on the usage of covid_state.py which is run from the command line. 
 
 ### Installation
-1) Create a folder (Repos) which will contain both this repo (**covid_state**) and the repo **NYT-covid-19-data**.
+1) In some convenient places on your computer, create a folder called **Repos**. This folder will contain both this repo (**covid_state**) and the repo **NYT-covid-19-data**.
 2) Change directory to the folder which you just created and clone the **covid_state** and **NYT-covid-19-data** repos by executing the following at the command line:
 
     a) git clone https://github.com/dpcook1130/covid_state.git
